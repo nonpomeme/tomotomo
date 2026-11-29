@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-11-29",
+  "title": "u4-1 人と組織の適合（P-Oフィット）",
+  "unit": "u4-1",
+  "reasons": [
+   "error：400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChWHLeptpRNffpuBqWQQ4\"}"
+  ]
+ },
+ {
+  "date": "2026-11-29",
+  "title": "u3-4 取引費用：内製するか、外に任せるか",
+  "unit": "u3-4",
+  "reasons": [
+   "error：400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChWHLdWmMc8Hfck7Nkw85\"}"
+  ]
+ },
+ {
   "date": "2026-11-28",
   "title": "u4-1 人と組織の適合（P-Oフィット）",
   "unit": "u4-1",
@@ -500,23 +516,6 @@
    "unique_answer：並べ替え問題n20261024-4は正解が一つに決まらない。「AIに渡す候補者情報について、利用目的・保管範囲・破棄のルールを決める」は、工程の分解や採点より前、または同時に置いても筋が通る。候補者情報をAIに渡すこと自体は最初から決まっているので、ルールを先に作る順番も十分妥当であり、解説の「対象が決まるとAIに渡す情報も決まる」だけでは一つに絞れない。",
    "background_accuracy：n20261024-4の解説「一般に業務改革では『現状把握→優先順位づけ→統制設計→試行→展開』の順が基本です」は、根拠を示さずに一般論として言い切っている。これが並べ替え問題の正解の根拠にもなっている。",
    "question_expertise：6問すべてが専門家の検定試験の水準とは言えない。n20261024-6は問題文の採点表を足し算すれば解ける（22・16・15・10点）。n20261024-4は記事の手順と常識で並べられる。n20261024-5も、正解以外の選択肢（「直ちに罰則」「自動的に担保」）が常識で消去できる。"
-  ]
- },
- {
-  "date": "2026-10-12",
-  "title": "AIが業界地図を書き換える ――ITサービス・SaaS業界で再編の波が本格化。M&A動向と主要プレイヤーの業績を分析",
-  "url": "https://prtimes.jp/main/html/rd/p/000000014.000142899.html",
-  "reasons": [
-   "unique_answer：order問題（n20261012-4）は「起きた順に」と時系列を問う。しかし出典では「業態・個社ごとに代替リスクを見極める動き」と「バックオフィス向け…株価は回復傾向」が同時並行の現状として並べて書かれており、前後関係は示されていない。また出典は「株価は引き続きTOPIXをアンダーパフォーム」と述べ、アンダーパフォームは回復局面でも継続している。「TOPIXを下回って推移する」を見極め・回復より前の単独の段階として置く正解順は、出典だけでは一意に確定しない。",
-   "background_accuracy：背景ブロックの「非公開化は、上場企業が株式を買い集めて上場をやめること」は不正確。非公開化では通常、経営陣・ファンド・親会社などの買い手が株式を取得する。対象の上場企業自身が株式を買い集めるわけではない。直後の「経営陣が買い手に加わるものをMBO」という説明とも主語の整合が取れておらず、読者に誤解を与える。"
-  ]
- },
- {
-  "date": "2026-10-11",
-  "title": "artienceとＤＩＣ、業界初となるフィルムパッケージのリサイクル評価に関する業界共通プロトコルを策定",
-  "url": "https://prtimes.jp/main/html/rd/p/000000229.000068461.html",
-  "reasons": [
-   "error：形式チェックに合格しませんでした"
   ]
  }
 ]
