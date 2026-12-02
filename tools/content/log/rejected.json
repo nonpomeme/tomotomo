@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-03",
+  "title": "u4-3 現実的な仕事情報の事前提示（RJP）",
+  "unit": "u4-3",
+  "reasons": [
+   "error：400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chd9Tjaw7F4Y4Qm1wXakd\"}"
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "title": "u4-2 予測力のある選考：構造化面接",
+  "unit": "u4-2",
+  "reasons": [
+   "error：400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chd9Tj2wuZLnPVe1UzRd3\"}"
+  ]
+ },
+ {
   "date": "2026-12-01",
   "title": "u4-3 現実的な仕事情報の事前提示（RJP）",
   "unit": "u4-3",
@@ -494,23 +510,6 @@
   "url": "https://prtimes.jp/main/html/rd/p/000000001.000188506.html",
   "reasons": [
    "error：調査で確かめられた事実が少なすぎます（2件）"
-  ]
- },
- {
-  "date": "2026-10-25",
-  "title": "専門知識：将来推計人口と労働力人口の見通し",
-  "url": "",
-  "reasons": [
-   "error：調査で確かめられた事実が少なすぎます（0件）"
-  ]
- },
- {
-  "date": "2026-10-25",
-  "title": "「2040年に向けた地域医療構想」について",
-  "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000080850_00019.html",
-  "reasons": [
-   "facts_grounded：改正法の概要PDF（001661944.pdf）は開いて確認できた。令和7年12月12日公布、施行は原則令和9年4月1日、市町村を調整会議の構成員として明記、医療機関機能報告制度の創設、病床削減支援事業はいずれも教材と一致した。一方、とりまとめPDF2件（001676424・001360724）は取得の途中でツールの利用上限に達し、本文を読めなかった。そのため、稼働率83%・効率化分+1%や、救急搬送75%増・在宅医療62%増などを一次資料で確かめられていない。特にQ1は「83%に効率化分を加えた値」を84%（+1ポイント）として正解を1,000床としている。調査メモの「+1%」だけでは、+1ポイントなのか83%×1.01なのかが決まらず、正解の根拠を裏付けられない。",
-   "question_expertise：Q3（「包括期」）は本文s3の重要ポイント①、Q2（稼働率は目標ではない）は④、Q5（救急75%増・在宅62%増、手術は減る）は②をそのまま読めば解ける。Q4の日付も背景と重要ポイント③にすべて書かれている。「記事の読み取りだけでは解けない、専門検定の水準」という基準を6問すべてで満たしてはいない。"
   ]
  }
 ]
