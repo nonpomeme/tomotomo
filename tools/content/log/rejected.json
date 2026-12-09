@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-09",
+  "title": "u5-4 フィードバックは逆効果にもなる",
+  "unit": "u5-4",
+  "reasons": [
+   "error：400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChqVUFhnt19htWbCM5aXn\"}"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "title": "u5-3 仕事の特性とワークデザイン",
+  "unit": "u5-3",
+  "reasons": [
+   "error：400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChqVUF94LFR7DYyTe1ZLJ\"}"
+  ]
+ },
+ {
   "date": "2026-12-08",
   "title": "u5-4 フィードバックは逆効果にもなる",
   "unit": "u5-4",
@@ -476,28 +492,6 @@
   "url": "https://prtimes.jp/main/html/rd/p/000000324.000017441.html",
   "reasons": [
    "error：回答から JSON（notes）を読み取れませんでした"
-  ]
- },
- {
-  "date": "2026-10-30",
-  "title": "事業存続型倒産は167件 4年連続の増加、存続率は35.8％に上昇",
-  "url": "https://prtimes.jp/main/html/rd/p/000001484.000043465.html",
-  "reasons": [
-   "facts_grounded：調査メモにない内容が事実として書かれている。opinionの「専門家が少ない中国地方の存続率が67.9％と最も高い」について、調査メモで専門家が少ないとされるのは北海道・東北・四国（各3〜6名程度）だけで、中国地方の専門家の人数は書かれていない。また背景の「中小企業約300万者のうち9割超が売上高5億円以下だった」は数字の対象を取り違えている（下記research参照）。",
-   "research：調査メモでは「再生フェーズ企業約40万者のうち9割超が売上高5億円以下」「中小企業の総数は約300万者」と別々の事実になっている。教材は背景で「中小企業約300万者のうち9割超が売上高5億円以下だった」、Q3のbgでも「中小企業約300万者のうち、9割超が売上高5億円以下です」と書いており、母数を300万者にすり替えている。また経営者の視点の「黒字でも、借入が稼ぎに比べて重すぎれば再生フェーズに入る」は、もう一つの条件である債務超過を落としていて、定義の説明として不正確。なお一次資料のPDFを開いて確かめようとしたが、取得したデータを読み出す前にツールの利用上限に達し、URLの中身は確認できなかった。",
-   "fact_vs_interpretation：「AIの解釈」の欄に、根拠のない事実の主張（中国地方は専門家が少ない）が入っており、その前提から「支援人材の多さ＝存続率の高さという単純な説明も成り立たない」と結論づけている。解釈の中に誤った事実が混ざっている。chatは「事実として」「AIの解釈としては」を書き分けていて、この点は良い。",
-   "natural_distractors：Q5の選択肢「合併と同じ扱いになり、労働契約が包括的に承継される」は、問いの業種の代替性と関係がなく、明らかに不自然。Q6の「ただちに破産を申し立て、採用も全面的に止める」も極端すぎて、消去法で外せてしまう。",
-   "background_accuracy：上に挙げた「300万者のうち9割超」の誤り、中国地方の専門家数についての根拠のない断定、再生フェーズの定義から債務超過を落とした説明がある。",
-   "evidence_rank：Q1とQ5の根拠はランクCのPR TIMESだけなのに、存続率0％や定義の内容を確定的な事実として扱っている。s3の「事実」ブロックもランクCだけを根拠にしている。",
-   "question_expertise：Q5は記事の「代替性が高い業種の存続率は0％」を読めば解けるうえ、誤答も常識で外せる。Q4の並べ替えも常識的な順序で解ける。6問すべてが検定試験の水準には達していない。"
-  ]
- },
- {
-  "date": "2026-10-29",
-  "title": "専門知識：有効求人倍率の定義と、ハローワーク統計としての限界",
-  "url": "",
-  "reasons": [
-   "error：調査で確かめられた事実が少なすぎます（1件）"
   ]
  }
 ]
