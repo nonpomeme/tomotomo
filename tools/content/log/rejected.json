@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-16",
+  "title": "u7-3 組織から支援されているという知覚",
+  "unit": "u7-3",
+  "reasons": [
+   "error：400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci58C8S9did11JQNpBgUy\"}"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "title": "u7-2 組織的公正の4つの次元",
+  "unit": "u7-2",
+  "reasons": [
+   "error：400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci58C7UMLgsQrK3MFnra1\"}"
+  ]
+ },
+ {
   "date": "2026-12-15",
   "title": "u7-3 組織から支援されているという知覚",
   "unit": "u7-3",
@@ -464,22 +480,6 @@
   "unit": "u1-1",
   "reasons": [
    "error：調査で確かめられた事実が少なすぎます（単元の出典 1件＋確かめた事実 1件）"
-  ]
- },
- {
-  "date": "2026-11-15",
-  "title": "u0-2 人気の理論と、確かめられた知見は違う",
-  "unit": "u0-2",
-  "reasons": [
-   "error：調査で確かめられた事実が少なすぎます（単元の出典 3件＋確かめた事実 0件）"
-  ]
- },
- {
-  "date": "2026-11-15",
-  "title": "u0-1 エビデンスにもとづくマネジメントと、根拠の信頼度",
-  "unit": "u0-1",
-  "reasons": [
-   "error：調査で確かめられた事実が少なすぎます（単元の出典 2件＋確かめた事実 0件）"
   ]
  }
 ]
