@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-20",
+  "title": "u9-1 組織文化の3つのレベル",
+  "unit": "u9-1",
+  "reasons": [
+   "error：400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiBqrmPVpNNfhnznVCRy9\"}"
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "title": "u8-3 人はなぜ辞めるのか：離職の先行要因",
+  "unit": "u8-3",
+  "reasons": [
+   "error：400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiBqrkWuqPAx2AvaqFGAL\"}"
+  ]
+ },
+ {
   "date": "2026-12-19",
   "title": "u8-2 ワーク・エンゲージメント",
   "unit": "u8-2",
@@ -462,22 +478,6 @@
   "unit": "u2-1",
   "reasons": [
    "error：調査で確かめられた事実が少なすぎます（単元の出典 1件＋確かめた事実 1件）"
-  ]
- },
- {
-  "date": "2026-11-19",
-  "title": "u2-2 分化と統合",
-  "unit": "u2-2",
-  "reasons": [
-   "error：調査で確かめられた事実が少なすぎます（単元の出典 1件＋確かめた事実 0件）"
-  ]
- },
- {
-  "date": "2026-11-19",
-  "title": "u2-1 機械的組織と有機的組織",
-  "unit": "u2-1",
-  "reasons": [
-   "error：調査で確かめられた事実が少なすぎます（単元の出典 1件＋確かめた事実 0件）"
   ]
  }
 ]
