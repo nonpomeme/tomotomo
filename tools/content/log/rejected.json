@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-24",
+  "title": "u9-3 探索と活用",
+  "unit": "u9-3",
+  "reasons": [
+   "error：400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiKYZxMPBpDbAe4VzHRap\"}"
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "title": "u9-2 シングルループ学習とダブルループ学習",
+  "unit": "u9-2",
+  "reasons": [
+   "error：400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiKYZwHtGVLnpQ2N4t9Xc\"}"
+  ]
+ },
+ {
   "date": "2026-12-23",
   "title": "u9-3 探索と活用",
   "unit": "u9-3",
@@ -461,22 +477,6 @@
   "unit": "u2-3",
   "reasons": [
    "research_accuracy：問題3の解説に論理の誤りがある。「統計的に確かめられた類型ではないことは、Doty ほか（1993）で支持されなかったことからも分かります」の部分で、選択肢の「統計的に抽出された類型」（導出の方法）と「統計的に確かめられた」（検証の結果）を混同している。後の検証で支持されなかったことは、導出方法が統計的でなかったことの根拠にならない。問題1の解説の「階層を厚くすることを官僚制と同じものと見るのは、よくある通説的な誤解です」も、材料に裏付けのない断定。"
-  ]
- },
- {
-  "date": "2026-11-23",
-  "title": "u3-1 資源依存：組織は依存する相手に左右される",
-  "unit": "u3-1",
-  "reasons": [
-   "source：単元の出典 Pfeffer & Salancik (1978) とURLは載っている。しかし、利用者に見える出典名が途中で切れている。sources・evidence に「Davis, G. F. & Cobb, J. A. (2009) Resource Dependence Theory: Past and Future, R」「Drees, J. & Heugens, P. (2012/2013) Synthesizing and Extending Resource Dependen」とあり、掲載誌名や論文名が欠けている。サンプルの「Edmondson (1999) Administrative Science Quarterly」のような完全な書誌になっておらず、出典の記載として不十分。"
-  ]
- },
- {
-  "date": "2026-11-23",
-  "title": "u2-3 ミンツバーグの5つの組織形態",
-  "unit": "u2-3",
-  "reasons": [
-   "error：調査で確かめられた事実が少なすぎます（単元の出典 1件＋確かめた事実 0件）"
   ]
  }
 ]
