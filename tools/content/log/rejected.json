@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-29",
+  "title": "u10-4 危機とセンスメイキング",
+  "unit": "u10-4",
+  "reasons": [
+   "error：400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiVDom8QpZHjmS78VwPoq\"}"
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "title": "u10-3 コッターの8段階は検証されたか",
+  "unit": "u10-3",
+  "reasons": [
+   "error：400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiVDokYSSJiddEfF5zw9n\"}"
+  ]
+ },
+ {
   "date": "2026-12-28",
   "title": "u10-2 変革の受け手の反応",
   "unit": "u10-2",
@@ -461,22 +477,6 @@
   "unit": "u3-4",
   "reasons": [
    "error：400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChWHLdWmMc8Hfck7Nkw85\"}"
-  ]
- },
- {
-  "date": "2026-11-28",
-  "title": "u4-1 人と組織の適合（P-Oフィット）",
-  "unit": "u4-1",
-  "reasons": [
-   "error：調査で確かめられた事実が少なすぎます（単元の出典 1件＋確かめた事実 1件）"
-  ]
- },
- {
-  "date": "2026-11-28",
-  "title": "u3-4 取引費用：内製するか、外に任せるか",
-  "unit": "u3-4",
-  "reasons": [
-   "error：調査で確かめられた事実が少なすぎます（単元の出典 1件＋確かめた事実 2件）"
   ]
  }
 ]
