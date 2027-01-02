@@ -1,5 +1,21 @@
 [
  {
+  "date": "2027-01-02",
+  "title": "uj-2 データで見る日本の早期離職とエンゲージメント",
+  "unit": "uj-2",
+  "reasons": [
+   "error：400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CicfHkDKJRUi4Rvmdrv4o\"}"
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "title": "uj-1 メンバーシップ型とジョブ型",
+  "unit": "uj-1",
+  "reasons": [
+   "error：400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CicfHjLUstVp9RuJ6ahty\"}"
+  ]
+ },
+ {
   "date": "2027-01-01",
   "title": "uj-2 データで見る日本の早期離職とエンゲージメント",
   "unit": "uj-2",
@@ -461,22 +477,6 @@
   "unit": "u4-2",
   "reasons": [
    "error：400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChfQ8E6dfrvhH7r7QdgMw\"}"
-  ]
- },
- {
-  "date": "2026-12-03",
-  "title": "u4-3 現実的な仕事情報の事前提示（RJP）",
-  "unit": "u4-3",
-  "reasons": [
-   "error：400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chd9Tjaw7F4Y4Qm1wXakd\"}"
-  ]
- },
- {
-  "date": "2026-12-03",
-  "title": "u4-2 予測力のある選考：構造化面接",
-  "unit": "u4-2",
-  "reasons": [
-   "error：400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chd9Tj2wuZLnPVe1UzRd3\"}"
   ]
  }
 ]
